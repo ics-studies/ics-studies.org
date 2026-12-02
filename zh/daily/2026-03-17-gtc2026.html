@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <link rel="icon" type="image/svg+xml" href="/images/icons/favicon.svg">
+    <meta name="theme-color" content="#a78bfa">
+    <link rel="manifest" href="/manifest.json">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- ⬇️ 每日更新：修改日期和标题 -->
+    <title>2026年3月17日 - 黄仁勋说「每家公司都将使用AI，每个国家都将构建AI」 | 星际文明学</title>
+    <meta name="description" content="从星际文明学（ICS）框架分析NVIDIA GTC 2026主题演讲，探讨AI基础设施化浪潮中算力集中、路径锁定与递归自由度静默压缩的文明级风险。">
+    <!-- SEO优化 -->
+    <meta name="robots" content="index,follow">
+    <link rel="canonical" href="https://ics-studies.org/zh/daily/2026-03-17-gtc2026.html">
+    <!-- 多语言支持 -->
+    <link rel="alternate" hreflang="zh-CN" href="https://ics-studies.org/zh/daily/2026-03-17-gtc2026.html">
+    <link rel="alternate" hreflang="en" href="https://ics-studies.org/en/daily/2026-03-17-gtc2026.html">
+    <link rel="alternate" hreflang="x-default" href="https://ics-studies.org/en/daily/2026-03-17-gtc2026.html">
+    <!-- Open Graph -->
+    <meta property="og:type" content="article">
+    <meta property="og:locale" content="zh_CN">
+    <meta property="og:site_name" content="星际文明学">
+    <meta property="og:title" content="黄仁勋说「每家公司都将使用AI，每个国家都将构建AI」 | 星际文明学每日评论">
+    <meta property="og:description" content="从星际文明学（ICS）框架分析NVIDIA GTC 2026主题演讲，探讨AI基础设施化浪潮中算力集中、路径锁定与递归自由度静默压缩的文明级风险。">
+    <meta property="og:url" content="https://ics-studies.org/zh/daily/2026-03-17-gtc2026.html">
+    <meta property="og:image" content="https://ics-studies.org/images/og-default.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:type" content="image/jpeg">
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="GTC 2026：一句比听起来严肃得多的宣言 | ICS">
+    <meta name="twitter:description" content="从星际文明学（ICS）框架分析NVIDIA GTC 2026主题演讲，探讨AI基础设施化浪潮中算力集中、路径锁定与递归自由度静默压缩的文明级风险。">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;600;700&family=Noto+Serif+SC:wght@400;500;600;700;900&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="../../css/ics-sizefix.css">
+    <link rel="stylesheet" href="../../css/ics-article.css">
+    <link rel="stylesheet" href="../../css/ics-zh.css">
+    <style>
+        .nav-title {
+            font-family: 'Orbitron', var(--font-zh-sans);
+            font-size: 1.25rem;
+            font-weight: 600;
+            color: var(--color-text-primary);
+            letter-spacing: 0.5px;
+        }
+
+        .footer-logo-title {
+            font-family: 'Orbitron', sans-serif;
+            font-size: 1.1rem;
+            font-weight: 600;
+            color: var(--color-text-primary);
+        }
+    </style>
+    <style id="ics-search-styles">
+        /* ===== ICS Academic Search Module ===== */
+        .search-section {
+            background: linear-gradient(135deg, rgba(124, 58, 237, 0.15), rgba(6, 182, 212, 0.12));
+            border: 2px solid rgba(167, 139, 250, 0.35);
+            border-radius: 12px;
+            padding: 2.5rem 2rem;
+            margin-bottom: 4rem;
+        }
+        .search-header { text-align: center; margin-bottom: 1.5rem; }
+        .search-header h3 {
+            font-family: var(--font-en-display, 'Orbitron', sans-serif);
+            font-size: 1.3rem; font-weight: 700;
+            color: var(--color-text-primary, #fff);
+            text-transform: uppercase; letter-spacing: 0.05em;
+        }
+        .search-header p { font-size: 0.9rem; color: rgba(255, 255, 255, 0.6); }
+        .search-controls { display: flex; flex-direction: column; gap: 1rem; }
+        .search-input-group { display: flex; gap: 1rem; }
+        .search-input {
+            flex: 1; padding: 0.875rem 1.25rem;
+            background: rgba(255, 255, 255, 0.08);
+            border: 1.5px solid rgba(167, 139, 250, 0.4);
+            border-radius: 8px; color: var(--color-text-primary, #fff);
+            font-size: 0.9rem; outline: none;
+        }
+        .search-btn {
+            padding: 0.875rem 1.5rem;
+            background: linear-gradient(135deg, #7c3aed, #06b6d4);
+            color: white; border: none; border-radius: 8px;
+            font-weight: 600; cursor: pointer;
+        }
+        .filter-group { display: flex; flex-wrap: wrap; gap: 1rem; align-items: center; }
+        .filter-label { font-size: 0.85rem; color: rgba(255,255,255,0.7); }
+        .filter-button {
+            padding: 0.5rem 1rem;
+            background: rgba(255, 255, 255, 0.08);
+            border: 1px solid rgba(167, 139, 250, 0.3);
+            border-radius: 6px; color: rgba(255, 255, 255, 0.8);
+            cursor: pointer; font-size: 0.85rem;
+        }
+        .filter-button.active {
+            background: #7c3aed; color: white; border-color: #7c3aed;
+        }
+        .search-results {
+            margin-top: 1rem; display: none;
+            border: 1px solid rgba(167, 139, 250, 0.25);
+            border-radius: 10px; overflow: hidden;
+            background: rgba(10, 22, 40, 0.35);
+        }
+        .search-results.active { display: block; }
+        .search-result-item {
+            display: block; padding: 0.85rem 1rem;
+            border-bottom: 1px solid rgba(167, 139, 250, 0.15);
+            text-decoration: none; color: rgba(255, 255, 255, 0.9);
+            transition: background 0.2s ease;
+        }
+        .search-result-item:last-child { border-bottom: none; }
+        .search-result-item:hover { background: rgba(167, 139, 250, 0.12); }
+        .search-result-title { font-weight: 600; margin-bottom: 0.25rem; }
+        .search-result-meta { font-size: 0.8125rem; color: rgba(255, 255, 255, 0.6); }
+        .search-empty { padding: 1rem; color: rgba(255, 255, 255, 0.65); font-size: 0.9rem; }
+    </style>
+
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "2026年3月17日 - 黄仁勋说「每家公司都将使用AI，每个国家都将构建AI」 | 星际文明学",
+  "description": "从星际文明学（ICS）框架分析NVIDIA GTC 2026主题演讲，探讨AI基础设施化浪潮中算力集中、路径锁定与递归自由度静默压缩的文明级风险。",
+  "inLanguage": "zh-CN",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://ics-studies.org/zh/daily/2026-03-17-gtc2026.html"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "星际文明学",
+    "url": "https://ics-studies.org/"
+  }
+}
+    </script>
+</head>
+<body>
+    <!-- 导航栏 -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="/" class="nav-brand">
+                <svg class="nav-logo" viewBox="0 0 44 44" fill="none">
+                    <circle cx="22" cy="22" r="20" stroke="rgba(167,139,250,0.25)" stroke-width="1" fill="none" />
+                    <circle cx="22" cy="22" r="13" stroke="rgba(6,182,212,0.2)" stroke-width="1" fill="none" />
+                    <circle cx="22" cy="22" r="5" fill="rgba(167,139,250,0.9)" />
+                    <circle cx="22" cy="4" r="2.5" fill="rgba(6,182,212,1)">
+                        <animateTransform attributeName="transform" type="rotate" from="0 22 22" to="360 22 22" dur="8s" repeatCount="indefinite" />
+                    </circle>
+                </svg>
+                <div class="nav-brand-text">
+                    <span class="nav-title">星际文明学</span>
+                    <span class="nav-subtitle">Interstellar Civilization Studies</span>
+                </div>
+            </a>
+            <ul class="nav-links">
+                <li><a href="../首页.html" class="nav-link">首页</a></li>
+                <li><a href="../关于星际文明学.html" class="nav-link">关于</a></li>
+                <li><a href="../著作概述.html" class="nav-link">出版物</a></li>
+                <li><a href="../资源.html" class="nav-link">资源</a></li>
+                <li><a href="../焦点（公开版）.html" class="nav-link active">焦点（公开版）</a></li>
+                <li><a href="../人工智能助手.html" class="nav-link">AI助手</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="nav-search" aria-label="搜索">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="11" cy="11" r="8"></circle>
+                        <path d="m21 21-4.35-4.35"></path>
+                    </svg>
+                </button>
+                <div class="lang-switch">
+                    <a class='lang-btn' href='/en/daily/2026-03-17-gtc2026'>EN</a>
+                    <a class='lang-btn active' href='/zh/daily/2026-03-17-gtc2026'>中文</a>
+                </div>
+                <a href="/" class="nav-contact">联系我们</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero区域 -->
+    <section class="page-hero">
+        <div class="page-hero-bg">
+            <div class="nebula nebula-1"></div>
+            <div class="nebula nebula-2"></div>
+        </div>
+        <div class="page-hero-content">
+            <div class="container">
+                <h1 class="zh-page-title">【星际文明学视角】<br>每日热点评论</h1>
+                <div class="hero-intro-card">
+                    <p>从星际文明学的深时视角，解读前沿科技与文明发展的每日热点新闻，探讨其对人类长期未来的深远影响。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+         主内容区 - 每日更新区域开始
+         ========================================== -->
+    <main class="main-content">
+        <div class="container">
+
+            <!-- 文章元信息 -->
+            <div class="article-meta">
+                <div class="meta-item">
+                    <span class="meta-icon">📅</span>
+                    <span>2026年3月17日</span>
+                </div>
+                <div class="meta-item">
+                    <span class="meta-icon">⏱️</span>
+                    <span>阅读时长：约6分钟</span>
+                </div>
+                <span class="category-badge">AI治理 / 算力政治</span>
+            </div>
+
+            <!-- 新闻标题 -->
+            <section>
+                <h2 class="zh-section-title">黄仁勋说「每家公司都将使用AI，每个国家都将构建AI」——这话比它听起来，要严重得多</h2>
+                <!-- 新闻来源 -->
+                <div class="news-source">
+                    <span>来源：NVIDIA GTC 2026 主题演讲 / 多家主流媒体跟进报道</span>
+                    <span class="source-divider">|</span>
+                    <span>2026年3月16日</span>
+                </div>
+                <!-- 新闻摘要 -->
+                <div class="content-card">
+                    <p>3月16日，NVIDIA CEO黄仁勋在圣何塞SAP中心发表GTC 2026主题演讲，正式宣告「AI工业时代」开启。核心发布包括：下一代GPU平台Vera Rubin（预计2027年量产，算力较前代提升约5倍）、企业级AI智能体操作系统OpenClaw、开放大模型联盟Nemotron，以及图像生成技术DLSS 5。本届GTC吸引来自190余个国家逾三万名开发者、研究人员与商业领袖参与，较去年增长约20%。黄仁勋在演讲中宣告：「AI不再是单一突破——它是不可或缺的基础设施。每家公司都将使用它，每个国家都将构建它。」</p>
+                </div>
+            </section>
+
+            <!-- ICS视角分析 -->
+            <section>
+                <h2 class="zh-section-title">
+                    <span class="section-icon">🔍</span>
+                    ICS视角分析
+                </h2>
+
+                <!-- 分析点1 -->
+                <h3 class="zh-subsection-title">⚡ 算力集中化：「人人可用」≠「权力分散」</h3>
+                <div class="content-card">
+                    <p>Vera Rubin平台将在2027年前把前沿AI训练算力再提升5倍。这意味着：能够持续购买和运营顶端算力的主体，与大多数组织之间的能力差距，将同步加速拉大。「AI人人可用」和「AI的关键基础权力高度集中」，是两件可以同时为真的事——后者才是真正值得担忧的那个。</p>
+                    <p>ICS框架将这个问题置于<strong>递归自由度（RFD）</strong>的分析框架下。所谓递归自由度，不是指一个人有多少APP可以选，而是一个社会中，人们保留真实的、具有实质性不同后果的选择能力，到底还有多少。一个有一百个AI工具、但关键算力被少数主体垄断的世界，其递归自由度在结构上是收缩的。ICS框架分析表明，算力集中化是一种对文明长期选择空间的系统性压缩，其影响随时间非线性放大。</p>
+                </div>
+
+                <!-- 分析点2 -->
+                <h3 class="zh-subsection-title">🔒 技术锁定：今天的采购决策，五年后可能无法反悔</h3>
+                <div class="content-card">
+                    <p>当一个组织的核心运营逻辑嵌入特定厂商的AI智能体操作系统，当一个国家的算力基础设施路径与特定供应链绑定，退出成本会随时间非线性上升。今天看起来合理的技术采购决策，在五年之后可能已经实质上不可逆了。</p>
+                    <p>这正是ICS的<strong>可逆性原则（REV）</strong>所警示的核心：在不确定性仍然存在的时候，优先选择那个还能反悔的选项。REV原则的理论根基来自认知谦逊——既然我们对AI发展路径的长期后果存在深不确定性，就应该优先保留纠错能力，而非锁定路径。每一次「不可逆的技术决策」，都是对文明可能性空间的一次不可弥补的消耗。</p>
+                </div>
+
+                <!-- 分析点3 -->
+                <h3 class="zh-subsection-title">🧠 叙事锁定：「历史必然」话语的认知闭合效应</h3>
+                <div class="content-card">
+                    <p>「AI基础设施化是历史必然」这个叙事，在GTC的舞台上被塑造得极为有力。它的内在逻辑结构让质疑的声音在形式上显得是在「抵制进步」，有效地压缩了公共讨论空间。这种效应，比算力本身更难量化，但同样关键。</p>
+                    <p>ICS框架将这类叙事评估为<strong>MBCL（模因生物安全等级，Memetic Biosafety Control Level）3级</strong>：传播力高，具有明显的认知闭合效应，潜在地压缩了关于AI治理路径的多元讨论可能性。当一个社会对某项技术路径的讨论空间被系统性收窄，这本身就构成对递归自由度的一种间接损耗——不是通过技术手段，而是通过叙事机制完成的。</p>
+                </div>
+            </section>
+
+            <!-- 深时视角 -->
+            <section>
+                <h2 class="zh-section-title">
+                    <span class="section-icon">⏳</span>
+                    深时视角：百年与千年的影响
+                </h2>
+                <div class="content-card">
+                    <p>切换到T2层级（50年后）：假设现在的轨迹没有发生根本性的修正，2076年的历史学家回头看2026年，他们会在档案里找到什么？大概率是这样一个图景：AI基础设施的核心标准在2025至2028年间基本定型，治理框架的建立速度始终落后于技术部署的速度，关于算力集中度和标准多元化的讨论，在那几年里被大量有关「性能突破」的报道所淹没。</p>
+                    <p>这意味着，2026年前后的一些具体选择——谁来主导AI标准的制定、开放模型生态能否健康发展、国家和区域能否建立不被单一供应链绑定的算力能力——其影响绝不止于当下的竞争格局，而是在为文明级认知基础设施设定初始条件。<strong>初始条件的细微差异，在复杂系统中会随时间指数放大。</strong></p>
+                    <p>T3层级（百年尺度）：如果人机融合成为人类的主流存在方式，而接口标准和核心算力掌握在少数私人企业手中，这意味着人类意识的演化路径，将部分取决于商业利益的优化目标。这不是科幻——这是一条已经开始的路，且它的走向，正在2026年被悄悄设定。</p>
+                </div>
+                <!-- 引用框 -->
+                <div class="quote-box">
+                    <p>ICS框架称这种效应为「递归自由度的静默压缩」：不是一扇突然关上的门，而是一条渐渐变窄的走廊。等你意识到的时候，回头的代价，已经非常高了。</p>
+                </div>
+            </section>
+
+            <!-- 指标评估 -->
+            <section>
+                <h2 class="zh-section-title">
+                    <span class="section-icon">📊</span>
+                    指标评估
+                </h2>
+                <div class="content-card">
+                    <p><strong>宇宙意识标度（UCS）：</strong>N/A — 本文分析对象为产业格局与政策机制，非意识主体。</p>
+                    <p><strong>递归自由度（RFD）：</strong>概念估算 0.4–0.6，双向效应：AI工具扩展个体能力为正向，算力集中化压缩长期文明选择空间为负向，净效应待观察，整体呈收缩趋势。</p>
+                    <p><strong>承诺可逆可验证性（CRV）：</strong>概念估算 0.2–0.4，标准制定过程透明度低；厂商锁定机制强；行业层面回滚机制基本缺失，三项分量均偏低。</p>
+                    <p><strong>文明发展指数（CDI）：</strong>概念估算 0.5–0.7，能源与知识积累正面贡献明确；制度弹性与主体多样性存在系统性隐患，综合平衡后处于中位偏上。</p>
+                    <p><strong>模因生物安全等级（MBCL）：</strong>3级 — 「AI基础设施化是历史必然」叙事具有中高强度认知闭合效应，传播力强，对多元治理讨论有抑制作用。</p>
+                    <p><strong>宇宙尺度影响评估（CSIA）：</strong>5级 — 影响全球多个国家技术依赖结构，跨代深时影响文明基础设施格局，波及未来多代人的认知与行动可能性空间。</p>
+                    <p style="font-size:0.9rem; color:rgba(255,255,255,0.5); margin-top:1rem;">以上均为概念估算，ICS框架处于CRL 2-3阶段，误差范围较大。锚定：NC-3 · NK-4 · REV · RFD · FRL-5 · ICS-ANCHOR-B · ICS-ANCHOR-C</p>
+                </div>
+            </section>
+
+            <!-- 建议与展望 -->
+            <section>
+                <h2 class="zh-section-title">
+                    <span class="section-icon">💡</span>
+                    建议与展望
+                </h2>
+                <div class="content-card">
+                    <p><strong>对政策制定者：</strong>将「AI基础设施的可竞争性与可逆性」纳入技术主权战略的核心指标。不只是本地化部署，而是主动支持跨国开放算力生态和多元标准的形成，防止算力单极化在治理框架建立之前就已固化。具体而言，应推动国际层面的「AI基础设施标准开放协定」谈判，以IGT（跨代信托）框架为参照，明确将未来世代的技术选择权纳入当代决策评估。</p>
+                    <p><strong>对企业和机构技术决策者：</strong>在AI基础设施采购评估中，增加一项显式的「可逆退出成本」测算——三年后如果需要迁移，代价有多大？这不是悲观主义，而是基于REV原则的基本工程实践。锁定的速度，历来比我们预期的快。任何「一旦接入便无法脱离」的系统，都应在接入前触发FRL-5（禁止关闭回滚机制）的检查程序。</p>
+                </div>
+                <!-- 高亮框 -->
+                <div class="highlight-box">
+                    <p><strong>核心建议：</strong>在AI基础设施的窗口期尚未完全关闭之前，将「标准多元化与退出机制保障」提升至与「算力性能」同等优先级的政策议程。这是目前成本最低、影响最深远的干预时机。</p>
+                </div>
+            </section>
+
+            <!-- 相关链接（固定不变） -->
+            <section class="related-section">
+                <h2 class="zh-section-title">相关链接</h2>
+                <div class="related-links">
+                    <a href="/" class="footer-link">
+                        <span>返回新闻中心</span>
+                        <span>→</span>
+                    </a>
+                    <a href="/" class="footer-link">
+                        <span>咨询AI助手</span>
+                        <span>→</span>
+                    </a>
+                    <a href="/" class="footer-link">
+                        <span>查看相关著作</span>
+                        <span>→</span>
+                    </a>
+                    <a href="/" class="footer-link">
+                        <span>订阅更新</span>
+                        <span>→</span>
+                    </a>
+                </div>
+                <!-- 免责声明 -->
+                <div class="disclaimer">
+                    <p>本评论由星际文明学AI助手生成，经人工审核发布。观点仅供参考，欢迎理性讨论。</p>
+                </div>
+            </section>
+
+        </div>
+    
+        <!-- ===== ICS Academic Search Module ===== -->
+        <section class="search-section" id="icsSearchSection">
+            <div class="search-header">
+                <h3>🔍 学术搜索</h3>
+                <p>按关键词、分类或日期快速查找相关文章</p>
+            </div>
+            <div class="search-controls">
+                <div class="search-input-group">
+                    <input type="text" class="search-input" id="searchInput" placeholder="输入关键词：AI治理、太空治理、伦理……" aria-label="搜索文章">
+                    <button class="search-btn" id="searchBtn" onclick="performSearch()">搜索</button>
+                </div>
+                <div class="filter-group">
+                    <span class="filter-label">🏷️ 按分类筛选：</span>
+                    <button class="filter-button active" data-filter="all" onclick="filterByCategory(this)">全部</button>
+                    <button class="filter-button" data-filter="AI治理" onclick="filterByCategory(this)">AI治理</button>
+                    <button class="filter-button" data-filter="伦理" onclick="filterByCategory(this)">伦理</button>
+                    <button class="filter-button" data-filter="太空治理" onclick="filterByCategory(this)">太空治理</button>
+                </div>
+                <div id="searchResults" class="search-results" aria-live="polite"></div>
+            </div>
+        </section>
+</main>
+
+    <!-- Footer（固定不变） -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <div class="footer-logo">
+                    <svg viewBox="0 0 44 44" fill="none">
+                        <circle cx="22" cy="22" r="20" stroke="rgba(167,139,250,0.25)" stroke-width="1" fill="none" />
+                        <circle cx="22" cy="22" r="13" stroke="rgba(6,182,212,0.2)" stroke-width="1" fill="none" />
+                        <circle cx="22" cy="22" r="5" fill="rgba(167,139,250,0.9)" />
+                    </svg>
+                    <div class="footer-logo-text">
+                        <span class="footer-logo-title">星际文明学</span>
+                        <span class="footer-logo-sub">Interstellar Civilization Studies</span>
+                    </div>
+                </div>
+                <p class="footer-desc">探索文明学前沿，从宇宙治理到文明间接触，为人类星际未来提供理论指导。</p>
+            </div>
+            <div class="footer-col">
+                <h4>学科</h4>
+                <a href="/">概述</a>
+                <a href="/">核心概念</a>
+                <a href="/">方法论</a>
+            </div>
+            <div class="footer-col">
+                <h4>资源</h4>
+                <a href="/">出版物</a>
+                <a href="/">阅读清单</a>
+                <a href="/">术语表</a>
+            </div>
+            <div class="footer-col">
+                <h4>联系</h4>
+                <a href="/">联系我们</a>
+                <a href="mailto:members@ics-studies.org">members@ics-studies.org</a>
+                <a href="/zh/订阅通讯.html">订阅</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <span class="footer-copyright">© 2026 星际文明学。保留所有权利。</span>
+            <div class="footer-links">
+                <a href="/">隐私政策</a>
+                <a href="/">服务条款</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript（固定不变） -->
+    <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
+        const navbar = document.getElementById('navbar');
+        window.addEventListener('scroll', () => {
+            if (window.pageYOffset > 0) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+        });
+    </script>
+        <script src="/js/search-redirect.js"></script>
+<script src="/js/mobile-nav.js"></script>
+
+<!-- ICS 人工智能助手 -->
+<script>window.ICS_AI_CONFIG={endpoint:'https://ics-ai-assistant.franka328162810.workers.dev/chat',lang:'auto'};</script>
+<script src="/js/ai-assistant.js"></script>
+<script>
+/* ICS: 反邮箱混淆兜底（Cloudflare Scrape Shield 不可关闭时的还原脚本） */
+(function(){
+  function decode(h){
+    try{
+      var r='',k=parseInt(h.substr(0,2),16);
+      for(var i=2;i<h.length;i+=2){ r+=String.fromCharCode(parseInt(h.substr(i,2),16)^k); }
+      return r;
+    }catch(e){ return ''; }
+  }
+  function fix(){
+    var els=document.querySelectorAll('[data-cfemail]');
+    for(var i=0;i<els.length;i++){
+      var el=els[i], email=decode(el.getAttribute('data-cfemail'));
+      if(!email) continue;
+      el.textContent=email;
+      el.removeAttribute('data-cfemail');
+      el.classList.remove('__cf_email__');
+      var a=el.closest('a');
+      if(a && (a.getAttribute('href')||'').indexOf('/cdn-cgi/l/email-protection')===0){
+        a.setAttribute('href','mailto:'+email);
+      }
+    }
+    var html=document.body?document.body.innerHTML:'';
+    if(html.indexOf('[email\u00a0protected]')!==-1){
+      document.body.innerHTML=html.split('[email\u00a0protected]').join('members@ics-studies.org');
+    }
+  }
+  if(document.readyState==='loading'){ document.addEventListener('DOMContentLoaded',fix); }
+  else { fix(); }
+  window.addEventListener('load',function(){ setTimeout(fix,300); setTimeout(fix,1200); });
+})();
+</script>
+
+
+<script async id="netlify-rum-container" src="/.netlify/scripts/rum" data-netlify-rum-site-id="40d99467-6241-4ab8-88ba-ea11ea023808" data-netlify-deploy-branch="" data-netlify-deploy-context="production" data-netlify-cwv-token="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzaXRlX2lkIjoiNDBkOTk0NjctNjI0MS00YWI4LTg4YmEtZWExMWVhMDIzODA4IiwiYWNjb3VudF9pZCI6IjY5YTI0ODNkYmNjZmFhOGIxMWUwZjkzMCIsImRlcGxveV9pZCI6IjZhYTdkNDlmNmI4YzhiNmVjYzAzOGY0NCIsImlzc3VlciI6Im5mc2VydmVyIn0.qWSXGKro5gRiLq8OryUbhFv3zhc7ju2X9QaeDutmtqg"></script>
+<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a3b7f00aad6a907e',t:'MTc4OTQ3ODUxOQ=='};var a=document.createElement('script');a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script>
+<!-- ===== ICS Academic Search Module JS ===== -->
+<script id="ics-search-script">
+    (function () {
+        var searchIndex = [
+            {title:"AI治理：特朗普的禁令与Anthropic", category:"AI治理", date:"2026-03-04", url:"/zh/daily-commentary-archive/trump-anthropic-ban-20250304.html", keywords:["AI","治理","Anthropic","禁令"]},
+            {title:"AI五年规划与治理落差", category:"AI治理", date:"2026-03-08", url:"/zh/daily-commentary-archive/ai-five-year-plan-2026-03-08.html", keywords:["AI","规划","治理"]},
+            {title:"我们把垃圾扔进了太空，却没有人来清理", category:"太空治理", date:"2026-03-16", url:"/zh/daily-commentary-archive/space-debris-2026-03-16.html", keywords:["太空垃圾","轨道","清理"]},
+            {title:"阿尔忒弥斯II号：但谁来决定我们以什么姿态离开？", category:"太空治理", date:"2026-03-26", url:"/zh/daily-commentary-archive/artemis-ii-2026-03-26.html", keywords:["阿尔忒弥斯","月球","火星","可逆性"]},
+            {title:"当AI取代同事", category:"伦理", date:"2026-03-27", url:"/zh/daily-commentary-archive/when-ai-replaces-colleagues-2026-03-27.html", keywords:["AI","工作","伦理"]},
+            {title:"禁越红线：文明的绝对极限", category:"伦理", date:"2025-12-01", url:"/zh/forbidden-red-lines.html", keywords:["红线","伦理","极限"]},
+            {title:"太空治理分析", category:"太空治理", date:"2026-04-29", url:"/zh/每日热点评论.html", keywords:["SpaceX","IPO","轨道"]},
+            {title:"每日热点评论归档", category:"太空治理", date:"2026-05-12", url:"/zh/每日热点评论.html", keywords:["归档","评论","每日"]},
+            {title:"深度研究：星际文明学", category:"伦理", date:"2026-04-01", url:"/zh/深度研究.html", keywords:["研究","文明","星际"]}
+        ];
+        window.performSearch = function () {
+            var q = (document.getElementById('searchInput') ? document.getElementById('searchInput').value : '').trim().toLowerCase();
+            var af = (document.querySelector('.filter-button.active') ? document.querySelector('.filter-button.active').getAttribute('data-filter') : 'all') || 'all';
+            var res = searchIndex.filter(function (i) {
+                if (af !== 'all' && i.category !== af) return false;
+                if (!q) return true;
+                return (i.title + ' ' + i.category + ' ' + i.keywords.join(' ')).toLowerCase().indexOf(q) !== -1;
+            });
+            var c = document.getElementById('searchResults');
+            if (!c) return;
+            if (!res.length) {
+                c.innerHTML = '<div class="search-empty">没有找到结果。可试试：AI治理、太空治理、伦理。</div>';
+                c.classList.add('active'); return;
+            }
+            c.innerHTML = '<div class="search-empty">' + '找到 ' + res.length + ' 条结果' + '</div>' +
+                res.slice(0, 8).map(function (i) {
+                    return '<a class="search-result-item" href="' + i.url + '"><div class="search-result-title">' + i.title +
+                        '</div><div class="search-result-meta">' + i.category + ' \u00b7 ' + i.date + '</div></a>';
+                }).join('');
+            c.classList.add('active');
+        };
+        window.filterByCategory = function (btn) {
+            var all = document.querySelectorAll('.filter-button');
+            for (var k = 0; k < all.length; k++) all[k].classList.remove('active');
+            btn.classList.add('active');
+            window.performSearch();
+        };
+        var inp = document.getElementById('searchInput');
+        if (inp) inp.addEventListener('keydown', function (e) { if (e.key === 'Enter') { e.preventDefault(); window.performSearch(); } });
+    })();
+</script>
+
+<script async id="netlify-rum-container" src="/.netlify/scripts/rum" data-netlify-rum-site-id="40d99467-6241-4ab8-88ba-ea11ea023808" data-netlify-deploy-branch="" data-netlify-deploy-context="production" data-netlify-cwv-token="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzaXRlX2lkIjoiNDBkOTk0NjctNjI0MS00YWI4LTg4YmEtZWExMWVhMDIzODA4IiwiYWNjb3VudF9pZCI6IjY5YTI0ODNkYmNjZmFhOGIxMWUwZjkzMCIsImRlcGxveV9pZCI6IjZhYmRmYWRmOGI5NzM4NDY3MzQ1YTZiYSIsImlzc3VlciI6Im5mc2VydmVyIn0.xdj6oT1RiBrvD02NxfZ3qz-cFAPPUpXoSKbeWGab3uE"></script>
+<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a43b16b49ff6f5b8',t:'MTc5MDg1MzczNw=='};var a=document.createElement('script');a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script><script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/v31edd6df95cf4e85bb4c19e7a9bdbcba1788362987495" integrity="sha512-iIg7k2xntmwu6/uSb5tpc/hySgZc4eoL31yB29W6tJFo2akwjPWcEqnCEdJvGexCL0KEQwVYv5BlowfhVz26hg==" data-cf-beacon='{"version":"2024.11.0","token":"232b9d8552444a2e8f9dcfe63b091169","r":1,"spa":2}' crossorigin="anonymous"></script>
+</body>
+</html>

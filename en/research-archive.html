@@ -1,0 +1,1109 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <link rel="icon" type="image/svg+xml" href="/images/icons/favicon.svg">
+    <meta name="theme-color" content="#a78bfa">
+    <link rel="manifest" href="/manifest.json">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+    <meta name="googlebot" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+    <title>Research Archive | Interstellar Civilization Studies</title>
+    <meta name="description" content="Archive of in-depth research publications from ICS on technology and civilization">
+    <link rel="canonical" href="https://ics-studies.org/en/research-archive.html">
+    <link rel="alternate" hreflang="en" href="https://ics-studies.org/en/research-archive.html">
+    <link rel="alternate" hreflang="zh-CN" href="https://ics-studies.org/zh/%E7%A0%94%E7%A9%B6%E5%BD%92%E6%A1%A3.html">
+    <link rel="alternate" hreflang="x-default" href="https://ics-studies.org/en/research-archive.html">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:site_name" content="Interstellar Civilization Studies | ICS">
+    <meta property="og:title" content="Research Archive | Interstellar Civilization Studies">
+    <meta property="og:description" content="Archive of in-depth research publications from ICS on technology and civilization">
+    <meta property="og:image" content="https://ics-studies.org/images/og-default.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Research Archive | Interstellar Civilization Studies">
+    <meta name="twitter:description" content="Archive of in-depth research publications from ICS on technology and civilization">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Orbitron:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --color-deep-space: #0a1628;
+            --color-quantum-purple: #7c3aed;
+            --color-quantum-purple-light: #a78bfa;
+            --color-nebula-cyan: #06b6d4;
+            --color-nebula-cyan-light: #22d3ee;
+            --color-energy-gold: #f59e0b;
+            --color-text-primary: #ffffff;
+            --color-text-secondary: #e2e8f0;
+            --font-en-sans: 'Inter', sans-serif;
+            --font-en-display: 'Orbitron', sans-serif;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        html {
+            font-size: 14px !important;
+            scroll-behavior: smooth;
+        }
+        
+        body {
+            font-family: var(--font-en-sans);
+            font-weight: 300;
+            background: var(--color-deep-space);
+            color: var(--color-text-secondary);
+            line-height: 1.7;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        /* Skip-to-main link styles */
+        .skip-to-main {
+            position: absolute;
+            top: -40px;
+            left: 0;
+            background: rgba(167, 139, 250, 1);
+            color: white;
+            padding: 0.5rem 1rem;
+            text-decoration: none;
+            z-index: 100;
+            border-radius: 0 0 8px 0;
+        }
+
+        .skip-to-main:focus {
+            top: 0;
+        }
+        
+        .navbar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 1000;
+            background: rgba(10, 22, 40, 0.8);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(167, 139, 250, 0.1);
+        }
+        
+        .nav-container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 1rem 2rem;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+        
+        .nav-brand {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            text-decoration: none;
+        }
+        
+        .nav-logo {
+            width: 40px;
+            height: 40px;
+        }
+        
+        .nav-title {
+            font-family: var(--font-en-display);
+            font-size: 1rem;
+            font-weight: 700;
+            color: var(--color-text-primary);
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+        }
+        
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+            list-style: none;
+        }
+        
+        .nav-link {
+            font-family: var(--font-en-display);
+            font-size: 0.875rem;
+            font-weight: 400;
+            color: rgba(255, 255, 255, 0.7);
+            text-decoration: none;
+            letter-spacing: 0.1em;
+            transition: color 0.3s;
+        }
+        
+        .nav-link:hover, .nav-link.active {
+            color: var(--color-quantum-purple-light);
+        }
+        
+        .page-hero {
+            position: relative;
+            min-height: 50vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-top: 60px;
+            overflow: hidden;
+        }
+        
+        .page-hero-bg {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            z-index: 0;
+        }
+        
+        .nebula {
+            position: absolute;
+            border-radius: 50%;
+            filter: blur(80px);
+            opacity: 0.2;
+            animation: float 20s ease-in-out infinite;
+        }
+        
+        .nebula-1 {
+            width: 400px;
+            height: 400px;
+            background: radial-gradient(circle, var(--color-quantum-purple), transparent);
+            top: -100px;
+            left: -100px;
+        }
+        
+        .nebula-2 {
+            width: 300px;
+            height: 300px;
+            background: radial-gradient(circle, var(--color-nebula-cyan), transparent);
+            bottom: -50px;
+            right: -50px;
+        }
+        
+        @keyframes float {
+            0%, 100% { transform: translate(0, 0); }
+            50% { transform: translate(20px, -20px); }
+        }
+        
+        .page-hero-content {
+            position: relative;
+            z-index: 1;
+            text-align: center;
+            width: 100%;
+        }
+        
+        .page-title {
+            font-family: var(--font-en-display);
+            font-size: 2.5rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            background: linear-gradient(135deg, #ffffff 0%, var(--color-quantum-purple-light) 50%, var(--color-nebula-cyan) 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 1rem;
+        }
+        
+        .main-content {
+            flex: 1;
+            padding: 4rem 2rem;
+        }
+        
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+        
+        .archive-intro {
+            background: rgba(15, 23, 42, 0.6);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(167, 139, 250, 0.2);
+            border-radius: 16px;
+            padding: 2rem;
+            margin-bottom: 3rem;
+            text-align: center;
+        }
+        
+        .archive-intro p {
+            font-size: 1rem;
+            color: rgba(255, 255, 255, 0.8);
+            line-height: 1.8;
+        }
+        
+        /* Search Module Styles */
+        .search-section {
+            background: rgba(15, 23, 42, 0.6);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(167, 139, 250, 0.2);
+            border-radius: 16px;
+            padding: 2rem;
+            margin-bottom: 3rem;
+        }
+        
+        .search-header h3 {
+            font-size: 1.25rem;
+            color: var(--color-text-primary);
+            margin-bottom: 0.5rem;
+        }
+        
+        .search-header p {
+            font-size: 0.9rem;
+            color: rgba(255, 255, 255, 0.6);
+            margin-bottom: 1.5rem;
+        }
+        
+        .search-input-group {
+            display: flex;
+            gap: 0.75rem;
+            margin-bottom: 1rem;
+        }
+        
+        .search-input {
+            flex: 1;
+            padding: 0.75rem 1rem;
+            background: rgba(10, 22, 40, 0.6);
+            border: 1px solid rgba(167, 139, 250, 0.3);
+            border-radius: 8px;
+            color: var(--color-text-primary);
+            font-size: 0.95rem;
+            transition: all 0.3s;
+        }
+        
+        .search-input:focus {
+            outline: none;
+            border-color: var(--color-quantum-purple-light);
+            box-shadow: 0 0 0 3px rgba(167, 139, 250, 0.1);
+        }
+        
+        .search-btn {
+            padding: 0.75rem 1.5rem;
+            background: var(--color-quantum-purple);
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+        
+        .search-btn:hover {
+            background: var(--color-quantum-purple-light);
+            transform: translateY(-2px);
+        }
+        
+        .filter-group {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            align-items: center;
+            margin-bottom: 1rem;
+        }
+        
+        .filter-label {
+            font-size: 0.9rem;
+            color: rgba(255, 255, 255, 0.7);
+        }
+        
+        .filter-button {
+            padding: 0.5rem 1rem;
+            background: rgba(167, 139, 250, 0.1);
+            border: 1px solid rgba(167, 139, 250, 0.3);
+            border-radius: 6px;
+            color: rgba(255, 255, 255, 0.7);
+            font-size: 0.875rem;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+        
+        .filter-button:hover {
+            background: rgba(167, 139, 250, 0.2);
+            border-color: var(--color-quantum-purple-light);
+        }
+        
+        .filter-button.active {
+            background: var(--color-quantum-purple);
+            border-color: var(--color-quantum-purple);
+            color: white;
+        }
+        
+        .search-results {
+            display: none;
+            margin-top: 1rem;
+            max-height: 400px;
+            overflow-y: auto;
+        }
+        
+        .search-results.active {
+            display: block;
+        }
+        
+        .search-result-item {
+            display: block;
+            padding: 1rem;
+            background: rgba(10, 22, 40, 0.4);
+            border: 1px solid rgba(167, 139, 250, 0.2);
+            border-radius: 8px;
+            margin-bottom: 0.75rem;
+            text-decoration: none;
+            transition: all 0.3s;
+        }
+        
+        .search-result-item:hover {
+            border-color: var(--color-quantum-purple-light);
+            background: rgba(167, 139, 250, 0.1);
+            transform: translateX(4px);
+        }
+        
+        .search-result-title {
+            font-size: 1rem;
+            color: var(--color-text-primary);
+            font-weight: 500;
+            margin-bottom: 0.25rem;
+        }
+        
+        .search-result-meta {
+            font-size: 0.875rem;
+            color: rgba(255, 255, 255, 0.6);
+        }
+        
+        .search-empty {
+            padding: 1rem;
+            text-align: center;
+            color: rgba(255, 255, 255, 0.6);
+            font-size: 0.9rem;
+        }
+        
+        .research-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+        
+        .research-card {
+            background: rgba(15, 23, 42, 0.8);
+            border: 1px solid rgba(167, 139, 250, 0.2);
+            border-radius: 12px;
+            padding: 1.5rem;
+            transition: all 0.3s;
+            cursor: pointer;
+            display: flex;
+            flex-direction: column;
+        }
+        
+        .research-card:hover {
+            border-color: rgba(167, 139, 250, 0.5);
+            box-shadow: 0 8px 24px rgba(124, 58, 237, 0.2);
+            transform: translateY(-4px);
+        }
+        
+        .research-week {
+            font-family: var(--font-en-display);
+            font-size: 0.85rem;
+            color: var(--color-nebula-cyan);
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+        }
+        
+        .research-title {
+            font-size: 1.125rem;
+            font-weight: 500;
+            color: var(--color-text-primary);
+            margin-bottom: 0.75rem;
+            line-height: 1.4;
+            flex-grow: 1;
+        }
+        
+        .research-meta {
+            font-size: 0.875rem;
+            color: rgba(255, 255, 255, 0.6);
+            margin-bottom: 1rem;
+        }
+        
+        .research-link {
+            display: inline-block;
+            padding: 0.5rem 1rem;
+            background: rgba(167, 139, 250, 0.15);
+            color: var(--color-quantum-purple-light);
+            text-decoration: none;
+            border-radius: 6px;
+            font-size: 0.875rem;
+            transition: all 0.3s;
+            align-self: flex-start;
+        }
+        
+        .research-link:hover {
+            background: rgba(167, 139, 250, 0.25);
+            transform: translateX(4px);
+        }
+        
+        .footer {
+            background: rgba(10, 22, 40, 0.95);
+            border-top: 1px solid rgba(167, 139, 250, 0.1);
+            padding: 2rem;
+            margin-top: auto;
+        }
+        
+        .footer-content {
+            max-width: 1000px;
+            margin: 0 auto;
+            text-align: center;
+        }
+        
+        .footer-copyright {
+            font-size: 0.875rem;
+            color: rgba(255, 255, 255, 0.4);
+        }
+        
+        @media (max-width: 1024px) {
+            .nav-container {
+                padding: 1rem 1.5rem;
+            }
+            
+            .page-hero {
+                padding: 8rem 2rem 6rem;
+            }
+            
+            .research-grid {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 1.5rem;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+            }
+            
+            .nav-container {
+                padding: 0.875rem 1.25rem;
+            }
+            
+            .nav-logo {
+                width: 36px;
+                height: 36px;
+            }
+            
+            .nav-title {
+                font-size: 1.25rem;
+            }
+            
+            .page-title {
+                font-size: 1.625rem;
+                line-height: 1.3;
+            }
+            
+            .page-hero {
+                padding: 7rem 1.25rem 5rem;
+            }
+            
+            .research-grid {
+                grid-template-columns: 1fr;
+                gap: 1.25rem;
+            }
+            
+            .research-card {
+                padding: 1.25rem;
+            }
+        }
+    </style>
+
+<style id="nav-responsive-patch">
+/* ICS 导航响应式补丁 v5：9 项导航 + Launch + 语言切换在 1024px 以上完整显示 */
+/* 关键：.nav-link 取消左右内边距（原 16px×2 每项，9 项浪费 288px）；Launch 永不隐藏，仅逐档缩尺寸 */
+.navbar { padding: 0; }
+.navbar.scrolled { padding: 0; }
+.nav-container { padding: 1rem 2rem; }
+.nav-link {
+  white-space: nowrap;
+  padding: 0.5rem 0 !important;
+  background: none !important;
+}
+.nav-link:hover, .nav-link.active { background: none !important; }
+.nav-actions { flex-shrink: 0; }
+.nav-brand { flex-shrink: 0; }
+
+/* ── Launch 按钮（第77轮补齐：原为浏览器默认裸链接）── */
+.nav-launch {
+  font-family: var(--font-en-display, 'Orbitron', sans-serif);
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  height: 38px;
+  padding: 0 18px;
+  display: flex;
+  align-items: center;
+  background: linear-gradient(135deg, #f59e0b, #d97706);
+  color: #ffffff;
+  border-radius: 10px;
+  text-decoration: none;
+  white-space: nowrap;
+  flex-shrink: 0;
+  transition: all 0.3s ease;
+  box-shadow: 0 0 18px rgba(245, 158, 11, 0.3);
+}
+.nav-launch:hover { transform: translateY(-2px); box-shadow: 0 6px 25px rgba(245, 158, 11, 0.5); }
+
+@media (min-width: 1024px) {
+  .nav-links { display: flex !important; flex-shrink: 1; min-width: 0; }
+}
+@media (max-width: 1600px) { .nav-links { gap: 1.7rem; } }
+@media (max-width: 1440px) {
+  .nav-links { gap: 1.2rem; }
+  .nav-link { font-size: 0.78rem; letter-spacing: 0.02em; }
+  .nav-actions { gap: 0.75rem; }
+  .nav-container { padding: 1rem 1.5rem; }
+  .nav-launch { height: 36px; padding: 0 14px; font-size: 0.7rem; }
+  .nav-brand-text { display: none; }
+}
+@media (max-width: 1366px) {
+  .nav-links { gap: 1rem; }
+  .nav-link { font-size: 0.75rem; letter-spacing: 0.015em; }
+  .nav-launch { height: 34px; padding: 0 12px; font-size: 0.66rem; }
+  .nav-actions { gap: 0.65rem; }
+}
+@media (max-width: 1320px) {
+  .nav-links { gap: 0.82rem; }
+  .nav-link { font-size: 0.71rem; letter-spacing: 0.01em; }
+  .nav-launch { height: 32px; padding: 0 10px; font-size: 0.62rem; }
+  .nav-actions { gap: 0.55rem; }
+}
+@media (max-width: 1280px) {
+  .nav-links { gap: 0.7rem; }
+  .nav-link { font-size: 0.67rem; letter-spacing: 0.005em; }
+  .nav-launch { height: 30px; padding: 0 9px; font-size: 0.58rem; }
+  .nav-actions { gap: 0.5rem; }
+}
+@media (max-width: 1180px) {
+  .nav-links { gap: 0.58rem; }
+  .nav-link { font-size: 0.62rem; letter-spacing: 0; }
+  .nav-launch { height: 28px; padding: 0 7px; font-size: 0.54rem; }
+  .nav-actions { gap: 0.42rem; }
+  .nav-container { padding: 0.9rem 1.15rem; }
+}
+@media (max-width: 1080px) {
+  .nav-links { gap: 0.45rem; }
+  .nav-link { font-size: 0.57rem; letter-spacing: -0.005em; }
+  .nav-launch { height: 26px; padding: 0 6px; font-size: 0.5rem; border-radius: 8px; }
+  .nav-actions { gap: 0.35rem; }
+  .nav-search svg { width: 16px; height: 16px; }
+  .lang-btn { padding: 0.26rem 0.4rem; font-size: 0.64rem; }
+  .nav-contact, .nav-cta { padding: 0.46rem 0.7rem; font-size: 0.68rem; }
+}
+@media (max-width: 1024px) {
+  .nav-links { gap: 0.32rem; }
+  .nav-link { font-size: 0.53rem; letter-spacing: -0.015em; }
+  .nav-launch { height: 25px; padding: 0 5px; font-size: 0.48rem; }
+  .nav-actions { gap: 0.3rem; }
+  .nav-container { padding: 0.8rem 0.9rem; }
+  .nav-contact, .nav-cta { padding: 0.42rem 0.62rem; font-size: 0.65rem; }
+  .lang-btn { padding: 0.22rem 0.34rem; font-size: 0.6rem; }
+}
+</style>
+  <style id="nav-actions-patch-r78">
+/* ═══ 第78轮补丁A：消除折行 + 取消 .nav-link 左右内边距 ═══ */
+.nav-links {
+  display: flex !important;
+  flex-wrap: nowrap !important;
+  align-items: center;
+  list-style: none;
+  min-width: 0;
+}
+.nav-links > li {
+  display: flex;
+  align-items: center;
+  min-height: 0 !important;
+  height: auto !important;
+  flex: 0 0 auto;
+}
+.nav-link {
+  padding: 0.5rem 0 !important;
+  background: none !important;
+  display: inline-block;
+  white-space: nowrap;
+}
+.nav-link:hover, .nav-link.active { background: none !important; }
+
+
+/* ═══ 第78轮：导航操作区补齐（原缺失 .nav-actions）═══ */
+.nav-actions { display: flex; align-items: center; gap: 1.5rem; flex-shrink: 0; }
+.nav-search {
+  background: none; border: none; color: rgba(255,255,255,0.6);
+  cursor: pointer; padding: 0.5rem; transition: color 0.3s ease;
+  display: flex; align-items: center;
+}
+.nav-search:hover { color: var(--color-quantum-purple-light, #a78bfa); }
+.nav-search svg { width: 20px; height: 20px; }
+.lang-switch { display: flex; gap: 0.5rem; }
+.lang-btn {
+  font-family: var(--font-en-display, 'Orbitron', sans-serif);
+  font-size: 0.875rem; font-weight: 500;
+  padding: 0.5rem 1rem; border-radius: 6px; text-decoration: none;
+  color: rgba(255,255,255,0.6); text-transform: uppercase; letter-spacing: 0.05em;
+  transition: all 0.3s ease; white-space: nowrap;
+}
+.lang-btn:hover { color: rgba(255,255,255,0.9); }
+.lang-btn.active { background: rgba(167,139,250,0.2); color: var(--color-quantum-purple-light, #a78bfa); }
+.nav-launch {
+  font-family: var(--font-en-display, 'Orbitron', sans-serif);
+  font-size: 0.75rem; font-weight: 500; letter-spacing: 0.05em;
+  text-transform: uppercase;
+  height: 38px; padding: 0 18px;
+  display: flex; align-items: center;
+  background: linear-gradient(135deg, #f59e0b, #d97706);
+  color: #ffffff; border-radius: 10px; text-decoration: none;
+  white-space: nowrap; flex-shrink: 0;
+  transition: all 0.3s ease; box-shadow: 0 0 18px rgba(245,158,11,0.3);
+}
+.nav-launch:hover { transform: translateY(-2px); box-shadow: 0 6px 25px rgba(245,158,11,0.5); }
+.nav-contact {
+  font-family: var(--font-en-display, 'Orbitron', sans-serif);
+  font-size: 0.875rem; font-weight: 600; padding: 0.75rem 1.5rem;
+  background: linear-gradient(135deg, var(--color-quantum-purple, #7c3aed), var(--color-nebula-cyan, #06b6d4));
+  color: #ffffff; text-decoration: none; text-transform: uppercase;
+  letter-spacing: 0.05em; border-radius: 8px;
+  transition: all 0.3s ease; white-space: nowrap;
+}
+.nav-contact:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(167,139,250,0.3); }
+
+
+/* ═══ 第78轮补丁F：布局硬约束 + 按页字号 ═══ */
+/* 布局硬约束：三区块互不重叠、互不越界 */
+.nav-container {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  flex-wrap: nowrap !important;
+}
+.nav-brand { flex: 0 0 auto !important; }
+.nav-links {
+  flex: 0 1 auto !important;
+  min-width: 0 !important;
+  flex-wrap: nowrap !important;
+  align-items: center !important;
+  margin: 0 0.6rem !important;
+}
+.nav-links > li { flex: 0 0 auto !important; min-height: 0 !important; }
+.nav-link { padding: 0.5rem 0 !important; background: none !important; display: inline-block !important; }
+.nav-actions { flex: 0 0 auto !important; margin-left: auto !important; }
+
+/* 按页字号梯度（实测：EN） */
+@media (min-width: 1600px) {
+  .nav-link { font-size: 0.72rem !important; letter-spacing: 0.015em !important; }
+  .nav-links { gap: 0.9rem !important; }
+  .nav-actions { gap: 0.6rem !important; }
+  .nav-launch { height: 34px !important; padding: 0 12px !important; font-size: 0.66rem !important; }
+  .lang-btn { padding: 0.42rem 0.66rem !important; font-size: 0.72rem !important; }
+  .nav-contact { padding: 0.58rem 1rem !important; font-size: 0.76rem !important; }
+  .nav-search svg { width: 18px !important; height: 18px !important; }
+}
+@media (min-width: 1366px) and (max-width: 1599px) {
+  .nav-link { font-size: 0.70rem !important; letter-spacing: 0.012em !important; }
+  .nav-links { gap: 0.8rem !important; }
+  .nav-actions { gap: 0.55rem !important; }
+  .nav-launch { height: 33px !important; padding: 0 11px !important; font-size: 0.64rem !important; }
+  .lang-btn { padding: 0.4rem 0.62rem !important; font-size: 0.7rem !important; }
+  .nav-contact { padding: 0.55rem 0.95rem !important; font-size: 0.73rem !important; }
+  .nav-search svg { width: 17px !important; height: 17px !important; }
+}
+@media (min-width: 1025px) and (max-width: 1365px) {
+  .nav-link { font-size: 0.68rem !important; letter-spacing: 0.008em !important; }
+  .nav-links { gap: 0.68rem !important; }
+  .nav-actions { gap: 0.48rem !important; }
+  .nav-launch { height: 31px !important; padding: 0 9px !important; font-size: 0.62rem !important; }
+  .lang-btn { padding: 0.36rem 0.55rem !important; font-size: 0.66rem !important; }
+  .nav-contact { padding: 0.5rem 0.85rem !important; font-size: 0.68rem !important; }
+  .nav-search svg { width: 16px !important; height: 16px !important; }
+}
+
+@media (max-width: 1024px) {
+  .nav-link { font-size: 0.62rem !important; letter-spacing: 0 !important; }
+  .nav-links { gap: 0.42rem !important; }
+  .nav-actions { gap: 0.35rem !important; }
+  .nav-launch { height: 28px !important; padding: 0 7px !important; font-size: 0.56rem !important; }
+  .lang-btn { padding: 0.3rem 0.44rem !important; font-size: 0.62rem !important; }
+  .nav-contact { padding: 0.44rem 0.7rem !important; font-size: 0.62rem !important; }
+  .nav-search svg { width: 15px !important; height: 15px !important; }
+}
+/* ═══ 第78轮：breadcrumb 样式补齐（原本 HTML 存在但无 CSS）═══ */
+.breadcrumb-nav {
+  background: rgba(167, 139, 250, 0.08);
+  margin-top: 69px;              /* 让开 fixed 主导航 */
+  padding: 0.85rem 0;
+  border-bottom: 1px solid rgba(167, 139, 250, 0.1);
+}
+.breadcrumb-nav > .container { max-width: 1400px !important; margin: 0 auto !important; padding: 0 2rem !important; }
+/* 面包屑已在 page-hero 之外，hero 顶部留白可收窄 */
+.page-hero { padding-top: 4rem !important; }
+@media (max-width: 1024px) {
+  .breadcrumb-nav { margin-top: 62px; padding: 0.7rem 0; }
+  .breadcrumb-nav > .container { padding: 0 1rem !important; }
+}
+.breadcrumb-nav > .container { max-width: 1400px; margin: 0 auto; padding: 0 2rem; }
+.breadcrumb-list { list-style: none; padding: 0; margin: 0; display: flex; gap: 0.5rem; flex-wrap: wrap; align-items: center; }
+.breadcrumb-list li { display: flex; align-items: center; }
+.breadcrumb-list li:not(:last-child)::after { content: '/'; margin-left: 0.5rem; color: rgba(167, 139, 250, 0.5); }
+.breadcrumb-list a { color: var(--color-text-primary, #ffffff) !important; text-decoration: none; transition: all 0.2s ease; }
+.breadcrumb-list a:link, .breadcrumb-list a:visited, .breadcrumb-list a:active { color: var(--color-text-primary, #ffffff) !important; }
+.breadcrumb-list a:hover { color: var(--color-text-primary, #ffffff) !important; text-decoration: underline; }
+.breadcrumb-list span { color: rgba(255, 255, 255, 0.7); }
+.breadcrumb-nav a:focus-visible { outline: 2px solid var(--color-quantum-purple-light, #a78bfa); outline-offset: 2px; }
+</style>
+</head>
+
+<body>
+    <!-- Skip to main content for keyboard users -->
+    <a href="#main-content" class="skip-to-main">Skip to main content</a>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a class='nav-brand' href='/en/'>
+                <svg class="nav-logo" viewBox="0 0 44 44" fill="none">
+                    <circle cx="22" cy="22" r="20" stroke="rgba(167,139,250,0.25)" stroke-width="1" fill="none" />
+                    <circle cx="22" cy="22" r="13" stroke="rgba(6,182,212,0.2)" stroke-width="1" fill="none" />
+                    <circle cx="22" cy="22" r="5" fill="rgba(167,139,250,0.9)" />
+                </svg>
+                <span class="nav-title">ICS</span>
+            </a>
+            <ul class="nav-links">
+                <li><a class='nav-link' href='/en/'>Home</a></li>
+                <li><a class='nav-link' href='/en/about'>About</a></li>
+                <li><a class='nav-link' href='/en/publications'>Publications</a></li>
+                <li><a class='nav-link' href='/en/resources'>Resources</a></li>
+                <li><a class='nav-link' href='/en/focus-public-edition'>Focus (Public Edition)</a></li>
+                <li><a class='nav-link' href='/en/briefing'>Membership</a></li>
+                <li><a class='nav-link' href='/en/newsletter'>Community</a></li>
+                <li><a class='nav-link' href='/en/in-depth-research'>Research</a></li>
+                <li><a class='nav-link' href='/en/ai-assistant'>AI Assistant</a></li>
+            </ul>
+          <div class="nav-actions">
+    <button class="nav-search" aria-label="Search" onclick="scrollToSearch()">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="11" cy="11" r="8"></circle>
+            <path d="m21 21-4.35-4.35"></path>
+        </svg>
+    </button>
+    <div class="lang-switch">
+        <a class='lang-btn active' href='/en/research-archive'>EN</a>
+        <a href="/zh/研究归档.html" class="lang-btn">中文</a>
+    </div>
+    <a class='nav-launch' href='/en/launch'>Launch</a>
+    <a class='nav-contact' href='/en/contact-us'>Contact</a>
+</div>
+        </div>
+    </nav>
+    <nav class="breadcrumb-nav" aria-label="Breadcrumb">
+        <div class="container">
+            <ol class="breadcrumb-list">
+                <li><a href='/en/'>Home</a></li>
+                <li><span>Research Archive</span></li>
+            </ol>
+        </div>
+    </nav>
+
+
+    <section class="page-hero">
+        <div class="page-hero-bg">
+            <div class="nebula nebula-1"></div>
+            <div class="nebula nebula-2"></div>
+        </div>
+        <!-- Breadcrumb Navigation -->
+<div class="page-hero-content">
+            <h1 class="page-title">Research Archive</h1>
+        </div>
+    </section>
+
+    <main class="main-content" role="main" id="main-content">
+        <div class="container">
+            <div class="archive-intro">
+                <p>🔬 Explore ICS academic research on technology, governance, and civilization development. Each publication represents rigorous analysis from the interstellar civilization perspective.</p>
+            </div>
+
+            <!-- Academic Search Module -->
+            <section class="search-section">
+                <div class="search-header">
+                    <h3>🔍 Academic Search</h3>
+                    <p>Quickly find relevant research articles by keywords, categories, or dates</p>
+                </div>
+                <div class="search-controls">
+                    <div class="search-input-group">
+                        <input 
+                            type="text" 
+                            class="search-input" 
+                            id="searchInput" 
+                            placeholder="Enter keywords: AI Governance, Existential Risk, Climate Change..."
+                            aria-label="Search articles"
+                        >
+                        <button class="search-btn" id="searchBtn" onclick="performSearch()">Search</button>
+                    </div>
+                    <div class="filter-group">
+                        <span class="filter-label">🏷️ Filter by Category:</span>
+                        <button class="filter-button active" data-filter="all" onclick="filterByCategory(this)">All</button>
+                        <button class="filter-button" data-filter="AI Governance" onclick="filterByCategory(this)">AI Governance</button>
+                        <button class="filter-button" data-filter="Existential Risk" onclick="filterByCategory(this)">Existential Risk</button>
+                        <button class="filter-button" data-filter="Space Governance" onclick="filterByCategory(this)">Space Governance</button>
+                        <button class="filter-button" data-filter="Climate Change" onclick="filterByCategory(this)">Climate Change</button>
+                        <button class="filter-button" data-filter="Life Sciences" onclick="filterByCategory(this)">Life Sciences</button>
+                    </div>
+                    <div id="searchResults" class="search-results" aria-live="polite"></div>
+                </div>
+            </section>
+
+            <div class="research-grid" id="researchGrid">
+                <div class="research-card" onclick="window.location.href='in-depth-research.html'">
+                    <div class="research-week">Week 3, April 2026</div>
+                    <h3 class="research-title">When AI Becomes a Black-Box Weapon: ICS Analysis of the Anthropic Mythos Incident</h3>
+                    <div class="research-meta">April 18, 2026 | AI Governance</div>
+                    <a class='research-link' href='/en/in-depth-research'>Read More →</a>
+                </div>
+                <div class="research-card" onclick="window.location.href='research-archive/in-depth-research-existential-risk-2026Q2.html'">
+                    <div class="research-week">Week 2, April 2026</div>
+                    <h3 class="research-title">When the Doomsday Clock Stops at 89 Seconds: The Global Governance Crisis of AI Existential Risk and the Narrowing of Civilization's Possibility Space</h3>
+                    <div class="research-meta">April 12, 2026 | Existential Risk</div>
+                    <a class='research-link' href='/en/research-archive/in-depth-research-existential-risk-2026q2'>Read More →</a>
+                </div>
+                <div class="research-card" onclick="window.location.href='articles/trump-anthropic-ban-20250304.html'">
+                    <div class="research-week">Week 1, March 2026</div>
+                    <h3 class="research-title">Trump's Ban on Anthropic: A Civilization-Level Conflict Between AI Ethics and Military Demands</h3>
+                    <div class="research-meta">March 4, 2026 | AI Governance</div>
+                    <a class='research-link' href='/en/articles/trump-anthropic-ban-20250304'>Read More →</a>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <p class="footer-copyright">© 2026 Interstellar Civilization Studies. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Search index data
+        const searchIndexEn = [
+            { title: 'When AI Becomes a Black-Box Weapon: ICS Analysis of the Anthropic Mythos Incident', category: 'AI Governance', date: '2026-04-18', url: 'in-depth-research.html', keywords: ['Anthropic', 'Mythos', 'AI Governance', 'Recursive Freedom', 'Black Box'] },
+            { title: 'When the Doomsday Clock Stops at 89 Seconds', category: 'Existential Risk', date: '2026-04-12', url: 'research-archive/in-depth-research-existential-risk-2026Q2.html', keywords: ['Doomsday Clock', 'FRL-5', 'CSIA', 'deep time'] },
+            { title: "In-Depth Research: Trump\'s Ban on Anthropic", category: 'AI Governance', date: '2026-03-04', url: 'articles/trump-anthropic-ban-20250304.html', keywords: ['Anthropic', 'AI Governance', 'Ethics', 'Trump'] },
+            { title: 'We Owe a Bill That No One Signed', category: 'Climate Change', date: '2026-03-25', url: 'daily/20260325-climate-bill.html', keywords: ['Climate', 'WMO', 'Global warming'] },
+            { title: 'Space Governance', category: 'Space Governance', date: '2025-01-01', url: 'space-governance.html', keywords: ['Space', 'Governance', 'Mars'] },
+            { title: 'Bacterial Intelligence Reveals Civilization\'s Fate', category: 'Life Sciences', date: '2026-03-14', url: 'daily-commentary-archive/bacterial-intelligence-2026-03-14.html', keywords: ['Retron', 'Gene editing', 'Life sciences'] },
+            { title: 'AI Governance', category: 'AI Governance', date: '2025-01-01', url: 'ai-governance.html', keywords: ['AI', 'Governance', 'Safety'] },
+            { title: 'Forbidden Red Lines', category: 'Existential Risk', date: '2025-01-01', url: 'forbidden-red-lines.html', keywords: ['FRL', 'Risk', 'Boundaries'] }
+        ];
+
+        let runtimeSearchIndexEn = searchIndexEn;
+
+        // Load shared search index
+        async function loadSearchIndexEn() {
+            try {
+                const res = await fetch('/data/content-index.json', { cache: 'no-cache' });
+                if (!res.ok) return;
+                const data = await res.json();
+                if (!Array.isArray(data)) return;
+                const enItems = data
+                    .filter(item => item.lang === 'en')
+                    .map(item => ({
+                        title: item.title,
+                        category: item.category,
+                        date: item.date,
+                        url: item.url,
+                        keywords: Array.isArray(item.keywords) ? item.keywords : []
+                    }));
+                if (enItems.length > 0) runtimeSearchIndexEn = enItems;
+                // 远端索引就绪后：若输入框仍有查询或筛选激活，用更完整索引重跑一次
+                if (typeof performSearch === 'function') {
+                    const _si = document.getElementById('searchInput');
+                    if (_si && (_si.value.trim() || document.querySelector('.filter-button.active'))) {
+                        performSearch();
+                    }
+                }
+
+            } catch (_) {
+                // Keep local fallback index
+            }
+        }
+
+        function escapeHtml(text) {
+            const map = { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#039;' };
+            return String(text).replace(/[&<>"']/g, m => map[m]);
+        }
+
+        function escapeRegExp(text) {
+            return String(text).replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+        }
+
+        function normalizeQuery(query) {
+            return String(query || '').trim().toLowerCase();
+        }
+
+        function highlightQuery(text, query) {
+            if (!query) return escapeHtml(text);
+            const escaped = escapeHtml(text);
+            const pattern = new RegExp(escapeRegExp(query), 'gi');
+            return escaped.replace(pattern, '<mark>$&</mark>');
+        }
+
+        function sortSearchResults(results) {
+            return results.slice().sort((a, b) => {
+                const da = new Date(a.date).getTime() || 0;
+                const db = new Date(b.date).getTime() || 0;
+                return db - da;
+            });
+        }
+
+        function renderSearchResults(results, query, filter) {
+            const container = document.getElementById('searchResults');
+            if (!container) return;
+
+            if (results.length === 0) {
+                container.innerHTML = `<div class="search-empty">No results found${query ? ` for "${escapeHtml(query)}"` : ''}${filter !== 'all' ? ` (category: ${escapeHtml(filter)})` : ''}. Try keywords: AI Governance, Existential Risk, Climate Change.</div>`;
+                container.classList.add('active');
+                return;
+            }
+
+            const total = results.length;
+            const header = `<div class="search-empty">Found ${total} result${total > 1 ? 's' : ''}${query ? ` (Keywords: ${escapeHtml(query)})` : ''}${filter !== 'all' ? ` (Category: ${escapeHtml(filter)})` : ''}${total > 8 ? `, showing latest ${Math.min(8, total)}` : ''}</div>`;
+            const items = sortSearchResults(results).slice(0, 8).map(item => `
+                <a class="search-result-item" href="${item.url}">
+                    <div class="search-result-title">${highlightQuery(item.title, query)}</div>
+                    <div class="search-result-meta">${escapeHtml(item.category)} · ${escapeHtml(item.date)}</div>
+                </a>
+            `).join('');
+
+            container.innerHTML = header + items;
+            container.classList.add('active');
+        }
+
+        function matchesSearch(item, query) {
+            if (!query) return true;
+            const haystack = `${item.title} ${item.category} ${item.keywords.join(' ')}`.toLowerCase();
+            return query.split(/\s+/).every(token => haystack.includes(token));
+        }
+
+        // Perform search
+        function performSearch() {
+            const input = document.getElementById('searchInput');
+            const query = normalizeQuery(input?.value);
+            const activeFilter = document.querySelector('.filter-button.active');
+            const filter = activeFilter ? activeFilter.getAttribute('data-filter') : 'all';
+
+            if (!query && filter === 'all') {
+                const container = document.getElementById('searchResults');
+                if (container) {
+                    container.classList.remove('active');
+                }
+                return;
+            }
+
+            const results = runtimeSearchIndexEn.filter(item => {
+                const passFilter = filter === 'all' || item.category === filter;
+                return passFilter && matchesSearch(item, query);
+            });
+
+            renderSearchResults(results, query, filter);
+        }
+
+        // Filter by category
+        function filterByCategory(button) {
+            document.querySelectorAll('.filter-button').forEach(btn => btn.classList.remove('active'));
+            button.classList.add('active');
+            performSearch();
+        }
+
+        // Scroll to search module (used by navbar search button)
+        function scrollToSearch() {
+            const searchSection = document.querySelector('.search-section');
+            if (searchSection) {
+                searchSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            }
+        }
+
+        // Initialize on page load
+        document.addEventListener('DOMContentLoaded', function() {
+            loadSearchIndexEn();
+            
+            // Search on Enter key
+            const searchInput = document.getElementById('searchInput');
+            if (searchInput) {
+                searchInput.addEventListener('keypress', function(e) {
+                    if (e.key === 'Enter') {
+                        performSearch();
+                    }
+                });
+            }
+
+            // Check URL parameters for direct search
+            const urlParams = new URLSearchParams(window.location.search);
+            const queryParam = urlParams.get('q');
+            if (queryParam && searchInput) {
+                searchInput.value = queryParam;
+                performSearch();
+                // Scroll to search results
+                setTimeout(() => {
+                    const searchSection = document.querySelector('.search-section');
+                    if (searchSection) {
+                        searchSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                    }
+                }, 100);
+            }
+            
+            const grid = document.getElementById('researchGrid');
+            // Archive items will be dynamically populated
+        });
+    </script>
+        <script src="/js/search-redirect.js"></script>
+<script src="/js/mobile-nav.js"></script>
+
+<!-- ICS AI Assistant -->
+<script>window.ICS_AI_CONFIG={endpoint:'https://ics-ai-assistant.franka328162810.workers.dev/chat',lang:'auto'};</script>
+<script src="/js/ai-assistant.js"></script>
+<script>
+/* ICS: 反邮箱混淆兜底（Cloudflare Scrape Shield 不可关闭时的还原脚本） */
+(function(){
+  function decode(h){
+    try{
+      var r='',k=parseInt(h.substr(0,2),16);
+      for(var i=2;i<h.length;i+=2){ r+=String.fromCharCode(parseInt(h.substr(i,2),16)^k); }
+      return r;
+    }catch(e){ return ''; }
+  }
+  function fix(){
+    var els=document.querySelectorAll('[data-cfemail]');
+    for(var i=0;i<els.length;i++){
+      var el=els[i], email=decode(el.getAttribute('data-cfemail'));
+      if(!email) continue;
+      el.textContent=email;
+      el.removeAttribute('data-cfemail');
+      el.classList.remove('__cf_email__');
+      var a=el.closest('a');
+      if(a && (a.getAttribute('href')||'').indexOf('/cdn-cgi/l/email-protection')===0){
+        a.setAttribute('href','mailto:'+email);
+      }
+    }
+    var html=document.body?document.body.innerHTML:'';
+    if(html.indexOf('[email\u00a0protected]')!==-1){
+      document.body.innerHTML=html.split('[email\u00a0protected]').join('members@ics-studies.org');
+    }
+  }
+  if(document.readyState==='loading'){ document.addEventListener('DOMContentLoaded',fix); }
+  else { fix(); }
+  window.addEventListener('load',function(){ setTimeout(fix,300); setTimeout(fix,1200); });
+})();
+</script>
+
+
+<script async id="netlify-rum-container" src="/.netlify/scripts/rum" data-netlify-rum-site-id="40d99467-6241-4ab8-88ba-ea11ea023808" data-netlify-deploy-branch="" data-netlify-deploy-context="production" data-netlify-cwv-token="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzaXRlX2lkIjoiNDBkOTk0NjctNjI0MS00YWI4LTg4YmEtZWExMWVhMDIzODA4IiwiYWNjb3VudF9pZCI6IjY5YTI0ODNkYmNjZmFhOGIxMWUwZjkzMCIsImRlcGxveV9pZCI6IjZhYmRmYWRmOGI5NzM4NDY3MzQ1YTZiYSIsImlzc3VlciI6Im5mc2VydmVyIn0.xdj6oT1RiBrvD02NxfZ3qz-cFAPPUpXoSKbeWGab3uE"></script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/v31edd6df95cf4e85bb4c19e7a9bdbcba1788362987495" integrity="sha512-iIg7k2xntmwu6/uSb5tpc/hySgZc4eoL31yB29W6tJFo2akwjPWcEqnCEdJvGexCL0KEQwVYv5BlowfhVz26hg==" data-cf-beacon='{"version":"2024.11.0","token":"232b9d8552444a2e8f9dcfe63b091169","r":1,"spa":2}' crossorigin="anonymous"></script>
+<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a43b1548abc5bd47',t:'MTc5MDg1MzY3OQ=='};var a=document.createElement('script');a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+
+</html>

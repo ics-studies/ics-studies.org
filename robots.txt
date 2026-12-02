@@ -1,0 +1,89 @@
+# As a condition of accessing this website, you agree to abide by the following
+# content signals:
+#
+# (a)  If a Content-Signal = yes, you may collect content for the corresponding
+#      use.
+# (b)  If a Content-Signal = no, you may not collect content for the
+#      corresponding use.
+# (c)  If the website operator does not include a Content-Signal for a
+#      corresponding use, the website operator neither grants nor restricts
+#      permission via Content-Signal with respect to the corresponding use.
+#
+# The content signals and their meanings are:
+#
+# search:    building a search index and providing search results (e.g., returning
+#            hyperlinks and short excerpts from your website's contents). Search does not
+#            include providing AI-generated content summaries.
+# ai-input:  inputting content into one or more AI models (e.g., retrieval
+#            augmented generation, grounding, or other real-time taking content for
+#            generative AI search answers).
+# ai-train:  training or fine-tuning AI models.
+#
+# ANY RESTRICTIONS EXPRESSED VIA CONTENT SIGNALS ARE EXPRESS RESERVATIONS OF
+# RIGHTS UNDER ARTICLE 4 OF THE EUROPEAN UNION DIRECTIVE 2019/790 ON COPYRIGHT
+# AND RELATED RIGHTS IN THE DIGITAL SINGLE MARKET.
+
+# ============================================================
+# 全局规则：允许搜索 + 允许 AI 搜索引用（ai-input），禁止 AI 训练（ai-train）
+# ============================================================
+User-agent: *
+Content-Signal: search=yes, ai-input=yes, ai-train=no
+Allow: /
+Disallow: /admin/
+
+# ---- 非目标 / 纯训练爬虫（保持禁止）----
+User-agent: Amazonbot
+Disallow: /
+
+User-agent: Applebot-Extended
+Disallow: /
+
+User-agent: FacebookBot
+Disallow: /
+
+User-agent: omgili
+Disallow: /
+
+User-agent: Omgilibot
+Disallow: /
+
+User-agent: YouBot
+Disallow: /
+
+User-agent: AhrefsBot
+Disallow: /
+
+User-agent: SemrushBot
+Disallow: /
+
+User-agent: MJ12bot
+Disallow: /
+
+User-agent: DotBot
+Disallow: /
+
+User-agent: Barkrowler
+Disallow: /
+
+User-agent: DataForSeoBot
+Disallow: /
+
+# ---- 搜索引擎与 AI 搜索爬虫 ----
+# 以下爬虫均继承上方 User-agent: * 的 Allow: / 规则（search=yes, ai-input=yes），
+# 故不再单独 Disallow，允许其抓取全站内容用于搜索引用：
+#   Googlebot / Bingbot / Baiduspider / Sogou / Yandex / SeznamBot
+#   GPTBot (OpenAI) / ChatGPT-User / ClaudeBot / Claude-Web (Anthropic)
+#   PerplexityBot / Google-Extended (Gemini) / CCBot (Common Crawl)
+#   Bytespider (字节) / cohere-ai / Diffbot
+# 注意：训练仍通过 Content-Signal: ai-train=no 明确保留（禁止）。
+
+# Sitemap for SEO (English & Chinese)
+Sitemap: https://ics-studies.org/sitemap.xml
+
+# Language-specific notices
+# 中文页面 (Chinese pages)
+User-agent: Baiduspider
+Allow: /
+
+User-agent: Sogou
+Allow: /
